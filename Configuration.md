@@ -28,6 +28,8 @@ To prevent this, setting <code>INIT_FEEDS</code> as <code>True</code> re-writes 
 
 ## Database
 
+**Skip this if you're deploying to heroku using CLI.**
+
 Change the given variables below (`YOUR_USER`, etc.) to your preferred values.
 
 * Install PostgreSQL.
