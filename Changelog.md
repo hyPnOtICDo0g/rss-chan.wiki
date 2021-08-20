@@ -1,5 +1,3 @@
-# Changelog
-
 Here are the list of changes that addresses a few issues with some new features of my own.
 
 * Heroku support.
