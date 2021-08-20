@@ -1,1 +1,1 @@
-Welcome to the rss-chan wiki!
+>Welcome to the wiki. Use the sidebar to the right to hop onto different pages. Have fun!
