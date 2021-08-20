@@ -1,5 +1,3 @@
-# Configuration
-
 This guide is for Ubuntu/Debian Linux distribution & WSL. Deploying the bot on other distributions may vary.
 
 **Skip this page if you're using the heroku deploy button.**
