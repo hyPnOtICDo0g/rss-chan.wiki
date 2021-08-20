@@ -41,7 +41,7 @@ heroku ps:scale worker=0 -a appname
 ```
 # Locally
 
-Deploying locally is as simple as just executing the python script.
+Deploying locally is as simple as executing the python script.
 
 * Install python & pip.
 ```
