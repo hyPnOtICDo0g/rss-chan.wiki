@@ -28,6 +28,10 @@ cd rss-chan && heroku git:remote -a appname
 ```
 heroku stack:set container
 ```
+* Attach the `heroku-postgresql` addon to your app.
+```
+heroku addons:create heroku-postgresql
+```
 * Commit your changes & push it to heroku.
 ```
 git add -f config.env; git commit -m "Added Config"; git push heroku master -f
