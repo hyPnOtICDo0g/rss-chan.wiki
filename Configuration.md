@@ -1,4 +1,4 @@
-This guide is for Ubuntu/Debian Linux distribution & WSL. Deploying the bot on other distributions may vary.
+This guide is for Ubuntu/Debian Linux distributions & WSL. Deploying the bot on other distributions may vary.
 
 **Skip this page if you're using the heroku deploy button.**
 
@@ -11,11 +11,12 @@ mv config_sample.env config.env
 >Use your preferred text editor & fill up the env variables in `config.env`.
 
 * **BOT_TOKEN**: The Telegram bot token that you get from [@BotFather](https://t.me/BotFather).  
-* **OWNER_ID**: The Telegram User ID of the Bot Owner. Can be obtained from [@MissRose_bot](https://t.me/MissRose_bot) by using the /info command.
-* **CHAT_ID**: The id which you get from @MissRose_bot in a group by using /id command. (If you want the feeds in DM, fill this with the same value as OWNER_ID)
-* **DELAY**: Feed delay set to 600s (10 mins) by default. Fill this in **seconds** only.
-* **DATABASE_URL**: Check the [Database](https://github.com/hyPnOtICDo0g/rss-chan/wiki/_new#database) section for more info.
+* **OWNER_ID**: The Telegram User ID of the Bot Owner. Can be obtained from [@MissRose_bot](https://t.me/MissRose_bot) by using the `/info` command.
+* **CHAT_ID**: The chat ID where you want your feeds to be dumped. The ID which you get from [@MissRose_bot](https://t.me/MissRose_bot) in a group by using `/id` command. (If you want the feeds in DM, fill this with the same value as OWNER_ID)
+* **DELAY**: The delay between each feed request. Feed delay is set to 600s (10 mins) by default. Fill this in **seconds** only.
+* **DATABASE_URL**: Check the [Database](https://github.com/hyPnOtICDo0g/rss-chan/wiki/Configuration#database) section for more info.
 * **INIT_FEEDS**: Fill this as `True` to prevent feed spam on redeploy.  
+* **CUSTOM_MESSAGES**: To display a custom message at the top of every new feed.
 
 <details>
     <summary><code>INIT_FEEDS</code>, Explained.</summary>
