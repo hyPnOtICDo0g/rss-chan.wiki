@@ -14,9 +14,6 @@ Here are the list of changes that addresses a few issues with some new features 
 
 * Added verbose logging to handle errors.
 
-* Added a new env key `INIT_FEEDS` to prevent feed spam on redeploy.
-
 * The bot now sets the commands automatically.
 
 * Better text (message) formatting on telegram.
-
