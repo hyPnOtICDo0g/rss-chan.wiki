@@ -45,7 +45,7 @@ heroku ps:scale worker=0 -a appname
 ```
 # Locally
 
-Deploying locally is as simple as executing the python script.
+Deploying locally is as simple as executing the python script. It can be deployed via docker as well.
 
 * Install python & pip.
 ```
@@ -57,5 +57,5 @@ cd rss-chan && pip3 install -r requirements.txt
 ```
 * Execute the python script.
 ```
-python3 telegramRSSbot.py
+python3 -m bot
 ``` 
