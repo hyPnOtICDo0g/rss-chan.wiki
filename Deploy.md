@@ -43,9 +43,9 @@ heroku ps:scale worker=1 -a appname
 ```
 heroku ps:scale worker=0 -a appname
 ```
-# Locally
+# Self-host
 
-Deploying locally is as simple as executing the python script. It can be deployed via docker as well.
+Self-hosting the bot is as simple as executing the python script. It can be deployed via docker as well.
 
 * Install python & pip.
 ```
