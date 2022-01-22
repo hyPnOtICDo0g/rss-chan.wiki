@@ -7,3 +7,5 @@
 * Added a filter to prevent unauthorized access to the bot. Only the Bot Owner can now use the commands.
 
 * Added three new commands, `/template`, `/unsuball` & `/get`.
+
+**More detailed changes are explained in the commit messages.**
